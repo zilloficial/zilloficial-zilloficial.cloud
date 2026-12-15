@@ -102,7 +102,7 @@ section{scroll-margin-top:84px}
 .skip{position:fixed;left:12px;top:-60px;z-index:60;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;transition:top .2s}
 .skip:focus{top:12px}
 /* Navegação em vidro */
-.topnav{position:fixed;inset:10px 12px auto;z-index:50;display:flex;align-items:center;gap:18px;max-width:1240px;margin:0 auto;padding:9px 10px 9px 18px;border-radius:999px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(255,255,255,.65);box-shadow:0 8px 30px rgba(20,20,20,.1)}
+.topnav{position:fixed;inset:10px 12px auto;z-index:50;display:flex;align-items:center;gap:18px;max-width:1240px;margin:0 auto;padding:7px 8px 7px 18px;border-radius:999px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);border:1px solid rgba(255,255,255,.65);box-shadow:0 8px 30px rgba(20,20,20,.1)}
 @supports not (backdrop-filter:blur(1px)){.topnav{background:#fff}}
 .topnav .brand{font:800 15px Archivo,sans-serif;letter-spacing:.02em;white-space:nowrap}
 .topnav .brand b{color:var(--or)}
@@ -122,7 +122,7 @@ section{scroll-margin-top:84px}
 .name svg{width:clamp(24px,6vw,30px);height:clamp(24px,6vw,30px);flex:none}
 .hero h1{font-size:clamp(30px,8vw,42px);letter-spacing:-.02em}
 .tag,.bio,.stats{position:relative;z-index:2}
-.tag{color:var(--or-dark);font-weight:600;margin:8px 0 14px}
+.tag{color:var(--or-dark);font-weight:600;margin:10px 0 14px}
 .bio{color:var(--mute);margin:0 auto;max-width:440px}
 .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:26px 0 0}
 .stats div{background:rgba(246,246,247,.85);border:1px solid var(--line);border-radius:var(--radius);padding:16px 10px}
@@ -217,11 +217,12 @@ footer{border-top:1px solid var(--line);margin-top:20px;padding:36px 0 30px;colo
   body{background:radial-gradient(55% 55% at 12% 0%,rgba(255,90,31,.16),transparent 70%) fixed,var(--bg)}
   .topnav{inset-inline:20px}
   .layout{display:grid;grid-template-columns:340px minmax(0,1fr);gap:44px;max-width:1240px;margin:0 auto;padding:0 32px;align-items:start}
-  .side{position:sticky;top:0;height:100svh;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding-bottom:28px}
+  .side{position:sticky;top:0;height:100svh;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;padding:78px 0 28px}
   .side::-webkit-scrollbar{display:none}
   .side .wrap,.main .wrap{max-width:none;padding-inline:0}
   .hero{padding-bottom:20px}
-  .ph{width:100%;height:min(58svh,560px);min-height:400px;margin:0 0 -84px;border-radius:0 0 28px 28px}
+  .ph{width:100%;height:min(54svh,540px);min-height:380px;margin:0 0 -72px;border-radius:28px;box-shadow:0 24px 50px rgba(20,20,20,.14)}
+  .ph img{object-position:50% 12%}
   .hero h1{font-size:34px}
   .bio{font-size:15px}
   .stats{margin-top:20px}
@@ -243,7 +244,7 @@ footer{border-top:1px solid var(--line);margin-top:20px;padding:36px 0 30px;colo
 @media(min-width:1280px){
   .layout{grid-template-columns:400px minmax(0,1fr);gap:64px;max-width:1360px;padding-inline:40px}
   .topnav{max-width:1360px}
-  .ph{height:min(62svh,620px)}
+  .ph{height:min(56svh,560px)}
   .hero h1{font-size:38px}
   .main h2{font-size:42px}
   section p.lead{font-size:17px;max-width:640px}
